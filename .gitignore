@@ -1,0 +1,27 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MLflow local data (results are summarised in README.md and docs/)
+backend/mlflow.db
+backend/mlflow_old.db
+backend/mlruns/
+mlruns/
+
+# scratch files
+backend/test_cm.png
+backend/confusion_matrix_*.png
+
+# frontend
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+.vscode/
+backend/mlruns_old/
